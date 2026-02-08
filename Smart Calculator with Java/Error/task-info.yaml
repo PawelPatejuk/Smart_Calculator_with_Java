@@ -1,0 +1,8 @@
+type: edu
+custom_name: Error!
+files:
+  - name: src/calculator/Main.java
+    visible: true
+  - name: test/Test.java
+    visible: false
+feedback_link: https://hyperskill.org/projects/42/stages/224/implement#comment
